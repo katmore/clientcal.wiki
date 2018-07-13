@@ -1,4 +1,3 @@
-## Utilities
 The ClientCal project includes command-line utility scripts to facilitate installation and ongoing operation.
  * [user manager utility](#user-manager-utility)
  * [database export utility](#database-export-utility)
