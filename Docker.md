@@ -1,3 +1,10 @@
+Docker usage is facilitated with ClientCal as described in this document.
+
+## Table of Contents
+ * [Docker Compose application](#docker-compose-application)
+   * [Troubleshooting](#troubleshooting)
+ * [Docker images](#docker-images)
+
 ## Docker Compose application
 A *Docker Compose application* is provided in the ClientCal project. It facilitates a containerized deployment without the need to perform the individual "Installation Steps" other than managing web-users with the [user manager utility](./Utilities#user-manager-utility).
 
