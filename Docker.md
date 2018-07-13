@@ -1,15 +1,41 @@
 ## Docker Compose application
-A *Docker Compose application* is provided using **docker-compose**. It facilitates deploying a self-contained ClientCal application without the need to perform the individual "Installation Steps" other than managing web-users with the [user manager utility](./Utilities#user-manager-utility).
+A *Docker Compose application* is provided in the ClientCal project. It facilitates a containerized deployment without the need to perform the individual "Installation Steps" other than managing web-users with the [user manager utility](./Utilities#user-manager-utility).
 
 ### System requirements
  - [Docker](https://www.docker.com/community-edition) version 18.03 or newer
  - [Docker Compose](https://docs.docker.com/compose/) version 1.19 or newer
 
 ### Basic usage
-```
+```sh
 cd docker/compose/clientcal
 docker-compose build
 docker-compose up
+```
+
+### Utility usage
+The [ClientCal command-line utilities](./Utilities) can be executed using *docker-compose exec* on the "php-fpm" container and specifying the `-u clientcal` option. 
+
+For example, to run the [user-manager-utility](./Utilities#user-manager-utility)...
+```sh
+cd docker/compose/clientcal
+docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/web-user.php
+```
+
+An example of saving a backup of the MySQL database...
+```sh
+docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php
+```
+
+### Container image updates
+Containers can be safely removed and rebuilt with no risk of data loss because the ephemeral data is stored on host system.
+
+An example of updating the MySQL container (to use the latest version of MariaDB)...
+```sh
+cd docker/compose/clientcal
+docker-compose down mysql
+docker-compose rm -f php-fpm
+docker-compose build mysql
+docker-compose start mysql
 ```
 
 ### Details
