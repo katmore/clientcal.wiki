@@ -1,4 +1,4 @@
-## ClientCal Documentation Wiki
+## ClientCal Wiki Directory
  * [Installation](./Installation): installation instructions
  * [Utilities](./Utilities): command-line utility information
  * [Updating](./Updating): update-in-place instructions
