@@ -5,7 +5,7 @@ git clone https://github.com/katmore/clientcal.git
 cd clientcal
 ```
 
-### Installation - Step 1
+### Step 1
 **Composer update**
 
 Use `composer update` to install the necessary dependencies.
@@ -13,7 +13,7 @@ Use `composer update` to install the necessary dependencies.
 composer update
 ```
 
-### Installation - Step 2
+### Step 2
 **MySQL Preparation**
 
 A MySQL (or MariaDB) database must be provisioned along with a MySQL user with corresponding permissions by external means, such as with the mysql console.
@@ -23,7 +23,7 @@ mysql> CREATE DATABASE clientcal;
 mysql> GRANT ALL ON clientcal.* TO 'clientcal'@'localhost' IDENTIFIED BY ...
 ```
 
-### Installation - Step 3
+### Step 3
 **Initialize configuration**
 
 Use the command-line [**config update utility**](./Utilities#configuration-update-utility) to customize and properly configure the local clientcal installation.
@@ -32,7 +32,7 @@ Use the command-line [**config update utility**](./Utilities#configuration-updat
 php bin/config-update.php
 ```
 
-### Installation - Step 4
+### Step 4
 **Initialize Database**
 
 Use the the command-line [**database update utility**](./Utilities#database-update-utility) to install the latest database structure.
@@ -41,7 +41,7 @@ Use the the command-line [**database update utility**](./Utilities#database-upda
 php bin/db-update.php
 ```
 
-### Installation - Step 5
+### Step 5
 **Create a web user**
 
 Use the command-line [**user manager utility**](./Utilities#user-manager-utility) to create at least one web user that can login to the ClientCal web application.
