@@ -2,8 +2,8 @@
 A docker-compose application is provided using docker-compose. It facilitates deploying a self-contained ClientCal application without the need to perform the individual "Installation Steps" other than managing web-users with the [user manager utility](./Utilities#user-manager-utility). See [docker-compose.yml](/katmore/clientcal/blob/master/docker/compose/clientcal/docker-compose.yml) for full configuration details.
 
 ### Docker-compose application - system requirements
- - docker version 18.03 or newer
- - docker-compose version 1.19 or newer
+ - [Docker](https://www.docker.com/community-edition) version 18.03 or newer
+ - [Docker Compose](https://docs.docker.com/compose/) version 1.19 or newer
 
 ### Docker-compose application - basic usage
 ```
