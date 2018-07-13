@@ -30,6 +30,8 @@ docker-compose up
 ### Utility usage examples
 The [ClientCal command-line utilities](./Utilities) can be executed using *docker-compose exec* on the "php-fpm" container and specifying the `-u clientcal` option. 
 
+The `-u clientcal` option should *ALWAYS* be specified with when running the utilities with `exec` for safety and to avoid host file permission issues.
+
 For example, to run the [user-manager-utility](./Utilities#user-manager-utility)...
 ```sh
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/web-user.php
