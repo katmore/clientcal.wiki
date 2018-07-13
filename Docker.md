@@ -56,7 +56,7 @@ docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --
 ### Container image updates
 Containers can be removed and rebuilt without data loss because the ephemeral data is stored on host system.
 
-*It is always best practice to create a database backup before performing updates (i.e. `docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php`)*
+*It is always best practice to create a database backup before performing updates (i.e. `docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php`).*
 
 An example of updating the MySQL container (to use the latest version of MariaDB)...
 ```sh
