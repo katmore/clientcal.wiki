@@ -1,29 +1,31 @@
-## Update Workflow
-Active deployments of ClientCal can be safely upgraded in-place using a 3 step workflow.
+## Updating
+Existing deployments of ClientCal can be safely updated in-place using a three step workflow.
 
-The ClientCal source itself can be updated using the same means as when it was copied to a local system initially.
+### Prerequisites
+ * Updating ClientCal source:
 
-```sh
-cd clientcal
-git update
-```
+   If the ClientCal was initially copied to the deployment system using a version control system, it can be updated the same way:
+     ```sh
+     cd clientcal
+     git update
+     ```
 
-### Update Workflow - Step 1
-Use `composer update` to upgrade and install any new dependencies.
-```sh
-composer update
-```
+### Update workflow
 
-### Update Workflow - Step 2
-Use the [**config update utility**](./Utilities#configuration-update-utility) command-line script to safely upgrade the existing ClientCal configuration.
+ 1. Use `composer update` to upgrade and install any new dependencies.
 
-```sh
-php bin/config-update.php
-```
+    ```sh
+    composer update
+    ```
 
-### Update Workflow - Step 3
-Use the [**database update utility**](./Utilities#database-update-utility) command-line script to safely apply database schema updates (database migrations).
+ 1. Use the [**config update utility**](./Utilities#configuration-update-utility) command-line script to upgrade the existing ClientCal configuration.
 
-```sh
-php bin/db-update.php
-```
+    ```sh
+    php bin/config-update.php
+    ```
+
+ 1. Use the [**database update utility**](./Utilities#database-update-utility) command-line script to apply database schema updates (database migrations).
+
+    ```sh
+    php bin/db-update.php
+    ```
