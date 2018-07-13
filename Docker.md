@@ -4,6 +4,7 @@ Docker usage is facilitated with ClientCal as described in this document.
  * [Docker Compose application](#docker-compose-application)
    * [Utility usage examples](#utility-usage-examples)
    * [Troubleshooting](#troubleshooting)
+   * [Public deployment warning](#public-deployment-warning)
  * [Docker images](#docker-images)
 
 ## Docker Compose application
