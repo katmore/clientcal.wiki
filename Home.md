@@ -6,7 +6,7 @@ Scheduling, job, crew, and customer management web application for construction 
 ## Wiki Directory
  * [Installation](./Installation): installation instructions
  * [Utilities](./Utilities): command-line utility information
- * [Upgrades](./Upgrades): update-in-place instructions
+ * [Updating](./Updating): update-in-place instructions
  * [Docker](./Docker): docker images and docker-compose usage information
 
 ## Screenshots
