@@ -54,7 +54,7 @@ docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --
      *(if the ClientCal source was copied to the ~/clientcal path)*
 
 ### Container image updates
-Containers can be safely removed and rebuilt with no risk of data loss because the ephemeral data is stored on host system.
+Containers can be removed and rebuilt without data loss because the ephemeral data is stored on host system.
 
 An example of updating the MySQL container (to use the latest version of MariaDB)...
 ```sh
@@ -64,6 +64,7 @@ docker-compose rm -f php-fpm
 docker-compose build mysql
 docker-compose start mysql
 ```
+*It is always good practice to create a backup just in case (i.e. `docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php`)*
 
 ### Details
 When the *Docker Compose application* containers are run (via `docker-compose up` or `docker compose start`), the following occurs:
