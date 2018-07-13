@@ -15,7 +15,7 @@ docker-compose up
 ### Docker-compose application - configuration details
 When docker-compose containers are run (via `docker-compose up` or `docker compose start`), the following occurs:
  * non-ephemerial MySQL data is mounted on the host system
- * the database is initialized if starting the first time using the latest schema dump according to [db-schema.json](/app/data/schema-sql/db-schema.json)
+ * the database is initialized if starting the first time using the latest schema dump according to [db-schema.json](/katmore/clientcal/blob/master/app/data/schema-sql/db-schema.json)
  * php-fpm starts, and is available to nginx
  * nginx starts, and the ClientCal application is available on the local system
    * Default Entrypoint URL: http://localhost:8080
