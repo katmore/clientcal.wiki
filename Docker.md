@@ -14,9 +14,15 @@ A *Docker Compose application* is provided in the ClientCal project. It facilita
  - [Docker](https://www.docker.com/community-edition) version 18.03 or newer
  - [Docker Compose](https://docs.docker.com/compose/) version 1.19 or newer
 
-### Basic usage
+### Basic usage prerequisite
+On the host system, change to the *Docker compose application* directory
 ```sh
 cd docker/compose/clientcal
+```
+*All command-line examples in this document should be performed on the host system.*
+
+### Starting the containers
+```sh
 docker-compose build
 docker-compose up
 ```
@@ -26,19 +32,16 @@ The [ClientCal command-line utilities](./Utilities) can be executed using *docke
 
 For example, to run the [user-manager-utility](./Utilities#user-manager-utility)...
 ```sh
-cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/web-user.php
 ```
 
 An example of creating a labeled backup of the database...
 ```sh
-cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php
 ```
 
 An example of saving a backup of the database to an arbitrary path on the host system...
 ```sh
-cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --stdout > ~/my-clientcal-backup.sql
 ```
 
@@ -63,13 +66,20 @@ docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --
      *(if the ClientCal source was copied to the ~/clientcal path)*
 
 ### Container image updates
-Containers can be removed and rebuilt without data loss because the ephemeral data is stored on host system.
+Containers can be removed and rebuilt without data loss because the ephemeral data and source code is stored on the host system.
 
 *It is always best practice to create a database backup before performing updates (i.e. `docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php`).*
 
-An example of updating the MySQL container (to use the latest version of MariaDB)...
+An example of updating the MySQL container (to get the latest version of MariaDB and other system updates)...
 ```sh
-cd docker/compose/clientcal
+docker-compose down mysql
+docker-compose rm -f php-fpm
+docker-compose build mysql
+docker-compose start mysql
+```
+
+An example of updating the MySQL container (to get the latest version of MariaDB and other system updates)...
+```sh
 docker-compose down mysql
 docker-compose rm -f php-fpm
 docker-compose build mysql
