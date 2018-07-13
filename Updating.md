@@ -15,14 +15,14 @@ composer update
 ```
 
 ### Update Workflow - Step 2
-Use the [**config update utility**](#configuration-update-utility) command-line script to safely upgrade the existing ClientCal configuration.
+Use the [**config update utility**](./Utilities#configuration-update-utility) command-line script to safely upgrade the existing ClientCal configuration.
 
 ```sh
 php bin/config-update.php
 ```
 
 ### Update Workflow - Step 3
-Use the [**database update utility**](#database-update-utility) command-line script to safely apply database schema updates (database migrations).
+Use the [**database update utility**](./Utilities#database-update-utility) command-line script to safely apply database schema updates (database migrations).
 
 ```sh
 php bin/db-update.php
