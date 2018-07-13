@@ -1,4 +1,3 @@
-## Updating
 Existing deployments of ClientCal can be safely updated in-place using a three step workflow.
 
 ### Prerequisites
