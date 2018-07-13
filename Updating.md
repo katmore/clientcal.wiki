@@ -1,13 +1,7 @@
 Existing deployments of ClientCal can be safely updated in-place using a three step workflow.
 
 ### Prerequisites
- * Updating ClientCal source:
-
-   If the ClientCal was initially copied to the deployment system using a version control system, it can be updated the same way:
-     ```sh
-     cd clientcal
-     git update
-     ```
+ * Update ClientCal source to latest version (i.e. `git update`)
 
 ### Update workflow
 
