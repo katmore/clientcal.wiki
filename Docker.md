@@ -37,12 +37,12 @@ The following images are included to facilitate ClientCal usage with docker.
  * [**mariadb**](#mariadb-docker-image)
 
 ### PHP docker image
- * [php/Dockerfile](/docker/image/php/Dockerfile)
+ * [php/Dockerfile](/katmore/clientcal/blob/master/docker/image/php/Dockerfile)
 
 The "php" docker image contains all dependencies for running the ClientCal web application.
 It is suitable for stand-alone use (i.e. `docker run ...`) or in conjunction with docker-compose (such as configured in the "docker environment" included in this project). It uses [alpine linux](https://hub.docker.com/_/alpine/) and the [PHP Repositories for Alpine - by CODECASTS](https://github.com/codecasts/php-alpine) for php related packages.
 
 ### MariaDB docker image
- * [mariadb/Dockerfile](/docker/image/mariadb/Dockerfile)
+ * [mariadb/Dockerfile](/katmore/clientcal/blob/master/docker/image/mariadb/Dockerfile)
  
 The "mariadb" docker image provides a MariaDB service suitable for use with the "docker-compose environment" included in this project. It uses the [official mariadb image](https://hub.docker.com/_/mariadb/) with some user permissions tweaks to better facilitate executing seed scripts and saving non-ephemerial data to the host.
