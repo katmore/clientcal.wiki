@@ -12,7 +12,7 @@ docker-compose build
 docker-compose up
 ```
 
-### Utility usage
+### Utility usage examples
 The [ClientCal command-line utilities](./Utilities) can be executed using *docker-compose exec* on the "php-fpm" container and specifying the `-u clientcal` option. 
 
 For example, to run the [user-manager-utility](./Utilities#user-manager-utility)...
@@ -21,10 +21,37 @@ cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/web-user.php
 ```
 
-An example of saving a backup of the MySQL database...
+An example of creating a labeled backup of the database...
 ```sh
+cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php
 ```
+
+An example of saving a backup of the database to an arbitrary path on the host system...
+```sh
+cd docker/compose/clientcal
+docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --stdout > ~/my-clientcal-backup.sql
+```
+
+## Troubleshooting
+ * **Can't find a suitable configuration...** 
+   
+   If you get an error similar to the following:
+   ```txt
+   ERROR: 
+        Can't find a suitable configuration file in this directory or any
+        parent. Are you in the right directory?
+
+        Supported filenames: docker-compose.yml, docker-compose.yaml
+   ```
+
+   It means your current directory is not your deployment's "/docker/compose/clientcal" directory.
+
+   * Solution: Change to the *Docker compose application* directory, for example...
+     ```sh
+     $ cd ~/clientcal/docker/compose/clientcal
+     ```
+     *(if the ClientCal source was copied to the ~/clientcal path)*
 
 ### Container image updates
 Containers can be safely removed and rebuilt with no risk of data loss because the ephemeral data is stored on host system.
