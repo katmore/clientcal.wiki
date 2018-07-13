@@ -1,13 +1,16 @@
-# ClientCal
-Scheduling, job, crew, and customer management web application for construction companies.
- * Homepage: https://katmore.github.io/clientcal
- * Download: [.zip file](https://github.com/katmore/clientcal/zipball/latest-release), [.tar.gz](https://github.com/katmore/clientcal/tarball/latest-release)
-
-## Wiki Directory
+## ClientCal Documentation Wiki
  * [Installation](./Installation): installation instructions
  * [Utilities](./Utilities): command-line utility information
  * [Updating](./Updating): update-in-place instructions
  * [Docker](./Docker): docker images and docker-compose usage information
+
+## Related Resources
+ * Homepage: https://katmore.github.io/clientcal
+ * Github: https://github.com/katmore/clientcal
+ * Packagist: https://packagist.org/packages/katmore/clientcal
+ * Latest release: https://github.com/katmore/clientcal/releases/latest
+ * Documentation: https://github.com/katmore/clientcal/wiki.
+ * Homepage: https://katmore.github.io/clientcal
 
 ## Screenshots
 See the [Screenshots](https://katmore.github.io/clientcal/#screenshots) section of the [ClientCal homepage](https://katmore.github.io/clientcal/#screenshots).
