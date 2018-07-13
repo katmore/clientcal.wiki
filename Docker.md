@@ -19,7 +19,7 @@ On the host system, change to the *Docker compose application* directory
 ```sh
 cd docker/compose/clientcal
 ```
-*All command-line examples in this document should be performed on the host system.*
+*All command-line examples in this document should be performed on the host system in the the *Docker compose application* directory.*
 
 ### Starting the containers
 ```sh
