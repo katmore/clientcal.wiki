@@ -5,7 +5,7 @@ The ClientCal project includes command-line utility scripts to facilitate instal
  * [configuration update utility](#configuration-update-utility)
 
 ### user manager utility
- * Location: [bin/web-user.php](bin/web-user.php)
+ * Location: [bin/web-user.php](/katmore/clientcal/blob/master/bin/web-user.php)
 
 The **user manager utility** manages ClientCal web users. Web users can be created, removed, and modified.
    
@@ -32,7 +32,7 @@ php bin/web-user.php --help
 ```
 
 ### database export utility
- * Location: [bin/db-export.php](bin/db-export.php)
+ * Location: [bin/db-export.php](/katmore/clientcal/blob/master/bin/db-export.php)
  
 The **database export utility** facilitates the creation of database backups of the ClientCal database using the local installation configuration.
 
@@ -42,7 +42,7 @@ php bin/db-export.php --help
 ```
 
 ### database update utility
- * Location: [bin/db-update.php](bin/db-update.php)
+ * Location: [bin/db-update.php](/katmore/clientcal/blob/master/bin/db-update.php)
 
 The **database update utility** can be invoked without any arguments; it will prompt for all the required parameters (such as the host, dbname, user, pass, etc.). It reads the [app/data/db-schema.json](app/data/db-schema.json) file which specifies the latest database structure version and relative locations of the corresponding SQL resources. The latest SQL update and structure dumps for ClientCal are contained in the [app/data/schema-sql](app/data/schema-sql) directory. When a database is empty (i.e. contains no tables), the database is created from scratch using the SQL dump file of the latest database revision. For existing databases, migrations are perfomed using SQL update files as specified by a database revsions corresponding `db-version.json` file. The current applied schema version is stored in the table `schema_version` of the same database.
 
@@ -52,7 +52,7 @@ php bin/db-update.php --help
 ```
 
 ### configuration update utility
- * Location: [bin/config-update.php](bin/config-update.php)
+ * Location: [bin/config-update.php](/katmore/clientcal/blob/master/bin/config-update.php)
 
 ```sh
 php bin/config-update.php
