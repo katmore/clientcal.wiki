@@ -33,7 +33,7 @@ cd docker/compose/clientcal
 docker-compose exec -u clientcal php-fpm /var/www/clientcal/bin/db-export.php --stdout > ~/my-clientcal-backup.sql
 ```
 
-## Troubleshooting
+### Troubleshooting
  * **Can't find a suitable configuration...** 
    
    If you get an error similar to the following:
